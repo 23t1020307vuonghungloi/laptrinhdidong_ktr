@@ -1,17 +1,44 @@
-# shop_easy
+# laptrinhdidong_ktr
 
-A new Flutter project.
+Dự án ứng dụng di động được xây dựng bằng Flutter và Dart.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Đây là dự án Flutter phục vụ học tập và thực hành lập trình di động.
 
-A few resources to get you started if this is your first Flutter project:
+### Công nghệ sử dụng
+- Flutter.
+- Dart.
+- Android / iOS.
+- REST API.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Cài đặt dự án
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone repository:
+
+   ```bash
+   git clone https://github.com/23t1020307vuonghungloi/laptrinhdidong_ktr.git
+   ```
+
+2. Truy cập thư mục:
+
+   ```bash
+   cd laptrinhdidong_ktr
+   ```
+
+3. Cài đặt thư viện:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Chạy ứng dụng:
+
+   ```bash
+   flutter run
+   ```
+
+## Flutter Documentation
+
+- https://docs.flutter.dev/
+- https://dart.dev/
